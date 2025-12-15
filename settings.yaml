@@ -1,0 +1,62 @@
+server:
+  port: ${PORT:7860}
+  host: ${HOST:0.0.0.0}
+
+# Data storage settings
+data:
+  local_data_path: data
+
+# LLM Configuration
+llm:
+  mode: openai
+  max_tokens: 1024
+  temperature: 0.1
+  model: gpt-5
+  api_base: ${OPENAI_API_BASE:https://api.openai.com/v1}
+  api_key: ${OPENAI_API_KEY:}
+  request_timeout: 180
+  context_window: 4096
+
+# Embedding Configuration
+embedding:
+  mode: openai
+  embed_dim: 1536
+  model: text-embedding-3-small
+  api_base: ${OPENAI_API_BASE:https://api.openai.com/v1}
+  api_key: ${OPENAI_API_KEY:}
+  request_timeout: 180
+
+# Vector Store Configuration
+vectorstore:
+  database: qdrant
+
+# Qdrant Configuration
+qdrant:
+  # path: local_data/private_gpt/qdrant
+  collection: rag_documents
+  force_disable_check_same_thread: True
+
+# Ingestion Configuration
+ingestion:
+  chunk_size: 512
+  chunk_overlap: 50
+  dynamic_chunk: True
+  doc_style: general
+
+# Node Store Configuration
+node_store:
+  database: simple
+
+# UI Configuration
+ui:
+  chat:
+    max_context_length: 4096
+    system_prompt: "You are a helpful assistant. Answer questions based on the provided context. If the context doesn't contain the answer, say I don’t know."
+
+# Cost tracking settings
+cost_tracking:
+  enabled: true
+  model_costs:
+    "gpt-5-nano": 0.050  # per 1M tokens
+    "gpt-5-mini": 0.250  # per 1M tokens
+    "text-embedding-3-small": 0.0001  # per 1K tokens

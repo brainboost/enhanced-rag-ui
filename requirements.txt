@@ -1,0 +1,29 @@
+# Core AI Framework
+llama-index>=0.10.0
+llama-index-llms-openai>=0.1.0
+llama-index-embeddings-openai>=0.1.0
+llama-index-vector-stores-qdrant>=0.1.0
+qdrant-client>=1.7.0
+
+# Evaluation Framework
+trulens>=0.8.0
+
+# UI Framework
+gradio>=4.0.0
+
+# Additional dependencies for enhanced features
+openai>=1.0.0
+tiktoken>=0.5.0
+pyyaml>=6.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.15.0
+python-dotenv>=1.0.0
+fastapi>=0.104.0
+pydantic>=2.0.0
+pyarrow
+
+# Development dependencies
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0

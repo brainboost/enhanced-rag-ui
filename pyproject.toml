@@ -1,0 +1,53 @@
+[project]
+name = "enhanced-rag-app"
+version = "0.1.0"
+description = "Enhanced RAG application with evaluation and UI controls"
+requires-python = ">=3.13"
+dependencies = [
+    "llama-index>=0.10.0",
+    "llama-index-llms-openai>=0.1.0",
+    "llama-index-embeddings-openai>=0.1.0",
+    "llama-index-vector-stores-qdrant>=0.1.0",
+    "llama-index-retrievers-bm25>=0.6.5",
+    "qdrant-client>=1.7.0",
+    "trulens==2.5.1",
+    "trulens-apps-llamaindex>=2.5.1",
+    "gradio>=4.0.0",
+    "pandas>=2.0.0",
+    "numpy>=1.24.0",
+    "plotly>=5.15.0",
+    "python-dotenv>=1.0.0",
+    "pyyaml>=6.0.0",
+    "openai>=1.0.0",
+    "tiktoken>=0.5.0",
+    "fastapi>=0.104.0",
+    "pydantic>=2.0.0",
+    "pyarrow",
+    "trulens-providers-openai>=2.5.1",
+    "fastembed>=0.7.3",
+    "torch>=2.9.1",
+    "sentence-transformers>=5.1.2",
+    "typer-slim>=0.20.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0.0", "black>=23.0.0", "flake8>=6.0.0", "mypy>=1.0.0"]
+
+[dependency-groups]
+dev = ["pytest>=7.0.0", "black>=23.0.0", "flake8>=6.0.0", "mypy>=1.0.0"]
+
+[tool.black]
+line-length = 88
+target-version = ['py39']
+
+[tool.mypy]
+python_version = "3.13"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
