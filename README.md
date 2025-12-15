@@ -1,6 +1,6 @@
 # Enhanced RAG Application with TruLens Evaluation
 
-An AI application that allows users to ask questions about documents using the power of LLM through OpenAI API, with comprehensive RAG triad evaluation using TruLens.
+An AI application that allows users to ask questions about documents using the power of LLM through OpenAI API, with comprehensive RAG triad evaluation using TruLens integration.
 
 ## ✨ Features
 
@@ -60,7 +60,7 @@ An AI application that allows users to ask questions about documents using the p
 
 1. **Clone the repository**:
 ```bash
-git clone https://git.exadel.com/exadel-ai-eae/llms-in-practice/sergei-vedishchev.git
+git clone https://github.com/brainboost/enhanced-rag-ui.git
 cd sergei-vedishchev
 ```
 
@@ -300,8 +300,7 @@ sergei-vedishchev/
 ├── utils/                 # Utility modules
 │   ├── config_manager.py
 │   └── metrics_tracker.py
-├── data/documents/        # Document storage
-└── local_data/           # Application data
+└── data/documents/        # Document storage
 ```
 
 ## 📄 License
@@ -315,5 +314,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Gradio](https://github.com/gradio-app/gradio) - UI framework
 - [Qdrant](https://github.com/qdrant/qdrant) - Vector database
 - [OpenAI](https://openai.com/) - LLM API
-
-**Built with ❤️ for LLM in Practice course**
